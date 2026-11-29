@@ -8,6 +8,7 @@
     "Matheussftw",
     "kpopdev",
     "mohamed-oshiba",
+    "samiulcse1",
     "shahidazam2020-oss"
   ],
   "following": {
@@ -81,13 +82,24 @@
       "at": "2026-11-29T10:21:53+00:00",
       "event": "new_follower",
       "login": "shahidazam2020-oss"
+    },
+    {
+      "at": "2026-11-29T19:13:52+00:00",
+      "event": "new_follower",
+      "login": "samiulcse1"
+    },
+    {
+      "at": "2026-11-29T19:13:52+00:00",
+      "count": 8,
+      "event": "suggestions_published",
+      "issue": 3
     }
   ],
   "initialized": true,
   "last_review_date": "2026-11-29",
-  "last_run_at": "2026-11-29T10:21:53+00:00",
-  "last_suggestion_date": "2026-11-28",
-  "last_suggestion_issue": 2,
+  "last_run_at": "2026-11-29T19:13:52+00:00",
+  "last_suggestion_date": "2026-11-29",
+  "last_suggestion_issue": 3,
   "me": "SamucaFront",
   "pending_review": null,
   "suggested": {
@@ -100,6 +112,16 @@
       "issue": 2,
       "score": 71.12,
       "suggested_at": "2026-11-28T12:58:20+00:00"
+    },
+    "Bortlesboat": {
+      "issue": 3,
+      "score": 93.36,
+      "suggested_at": "2026-11-29T19:13:52+00:00"
+    },
+    "CDatarET": {
+      "issue": 3,
+      "score": 49.45,
+      "suggested_at": "2026-11-29T19:13:52+00:00"
     },
     "Edouard144": {
       "issue": 1,
@@ -121,10 +143,20 @@
       "score": 57.37,
       "suggested_at": "2026-11-27T12:15:01+00:00"
     },
+    "Jhoel777ar": {
+      "issue": 3,
+      "score": 45.07,
+      "suggested_at": "2026-11-29T19:13:52+00:00"
+    },
     "KipletingEdwin": {
       "issue": 2,
       "score": 64.14,
       "suggested_at": "2026-11-28T12:58:20+00:00"
+    },
+    "RealRadOne": {
+      "issue": 3,
+      "score": 62.03,
+      "suggested_at": "2026-11-29T19:13:52+00:00"
     },
     "aasimansari1": {
       "issue": 1,
@@ -156,10 +188,25 @@
       "score": 44.95,
       "suggested_at": "2026-11-28T12:58:20+00:00"
     },
+    "gr8monk3ys": {
+      "issue": 3,
+      "score": 75.67,
+      "suggested_at": "2026-11-29T19:13:52+00:00"
+    },
+    "haythamhakim": {
+      "issue": 3,
+      "score": 69.57,
+      "suggested_at": "2026-11-29T19:13:52+00:00"
+    },
     "hotcoding85": {
       "issue": 1,
       "score": 47.41,
       "suggested_at": "2026-11-27T12:15:01+00:00"
+    },
+    "jaundeigosl": {
+      "issue": 3,
+      "score": 47.99,
+      "suggested_at": "2026-11-29T19:13:52+00:00"
     },
     "joaocarpim": {
       "issue": 2,
@@ -200,6 +247,11 @@
       "issue": 2,
       "score": 70.28,
       "suggested_at": "2026-11-28T12:58:20+00:00"
+    },
+    "veto8": {
+      "issue": 3,
+      "score": 52.21,
+      "suggested_at": "2026-11-29T19:13:52+00:00"
     }
   },
   "unfollowed": {
