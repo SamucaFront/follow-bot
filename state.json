@@ -7,7 +7,8 @@
     "Fabioaug",
     "Matheussftw",
     "kpopdev",
-    "mohamed-oshiba"
+    "mohamed-oshiba",
+    "shahidazam2020-oss"
   ],
   "following": {
     "AhmAbd": {
@@ -75,11 +76,16 @@
       "count": 11,
       "event": "suggestions_published",
       "issue": 2
+    },
+    {
+      "at": "2026-11-29T10:21:53+00:00",
+      "event": "new_follower",
+      "login": "shahidazam2020-oss"
     }
   ],
   "initialized": true,
   "last_review_date": "2026-11-29",
-  "last_run_at": "2026-11-29T02:03:57+00:00",
+  "last_run_at": "2026-11-29T10:21:53+00:00",
   "last_suggestion_date": "2026-11-28",
   "last_suggestion_issue": 2,
   "me": "SamucaFront",
