@@ -6,6 +6,7 @@
   "followers": [
     "Fabioaug",
     "Matheussftw",
+    "NazmusSayad",
     "kpopdev",
     "mohamed-oshiba",
     "samiulcse1",
@@ -113,11 +114,16 @@
       "event": "followed",
       "login": "shahidazam2020-oss",
       "source": "manual"
+    },
+    {
+      "at": "2026-11-30T11:33:50+00:00",
+      "event": "new_follower",
+      "login": "NazmusSayad"
     }
   ],
   "initialized": true,
   "last_review_date": "2026-11-30",
-  "last_run_at": "2026-11-30T01:22:20+00:00",
+  "last_run_at": "2026-11-30T11:33:50+00:00",
   "last_suggestion_date": "2026-11-29",
   "last_suggestion_issue": 3,
   "me": "SamucaFront",
