@@ -111,13 +111,19 @@
       "at": "2026-12-01T01:59:27+00:00",
       "event": "lost_follower",
       "login": "samiulcse1"
+    },
+    {
+      "at": "2026-12-01T19:14:21+00:00",
+      "count": 6,
+      "event": "suggestions_published",
+      "issue": 4
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-01",
-  "last_run_at": "2026-12-01T01:59:27+00:00",
-  "last_suggestion_date": "2026-11-29",
-  "last_suggestion_issue": 3,
+  "last_run_at": "2026-12-01T19:14:21+00:00",
+  "last_suggestion_date": "2026-12-01",
+  "last_suggestion_issue": 4,
   "me": "SamucaFront",
   "pending_review": null,
   "suggested": {
@@ -125,6 +131,11 @@
       "issue": 1,
       "score": 75.35,
       "suggested_at": "2026-11-27T12:15:01+00:00"
+    },
+    "ArtunKARA": {
+      "issue": 4,
+      "score": 67.96,
+      "suggested_at": "2026-12-01T19:14:21+00:00"
     },
     "AugmentedRealityCat": {
       "issue": 2,
@@ -176,6 +187,11 @@
       "score": 62.03,
       "suggested_at": "2026-11-29T19:13:52+00:00"
     },
+    "Rikj000": {
+      "issue": 4,
+      "score": 75.54,
+      "suggested_at": "2026-12-01T19:14:21+00:00"
+    },
     "aasimansari1": {
       "issue": 1,
       "score": 50.38,
@@ -206,6 +222,11 @@
       "score": 44.95,
       "suggested_at": "2026-11-28T12:58:20+00:00"
     },
+    "fazofazaal": {
+      "issue": 4,
+      "score": 76.87,
+      "suggested_at": "2026-12-01T19:14:21+00:00"
+    },
     "gr8monk3ys": {
       "issue": 3,
       "score": 75.67,
@@ -215,6 +236,11 @@
       "issue": 3,
       "score": 69.57,
       "suggested_at": "2026-11-29T19:13:52+00:00"
+    },
+    "hillaryke": {
+      "issue": 4,
+      "score": 71.92,
+      "suggested_at": "2026-12-01T19:14:21+00:00"
     },
     "hotcoding85": {
       "issue": 1,
@@ -266,10 +292,20 @@
       "score": 70.28,
       "suggested_at": "2026-11-28T12:58:20+00:00"
     },
+    "thsuekfk2": {
+      "issue": 4,
+      "score": 51.38,
+      "suggested_at": "2026-12-01T19:14:21+00:00"
+    },
     "veto8": {
       "issue": 3,
       "score": 52.21,
       "suggested_at": "2026-11-29T19:13:52+00:00"
+    },
+    "zhzh2001": {
+      "issue": 4,
+      "score": 57.13,
+      "suggested_at": "2026-12-01T19:14:21+00:00"
     }
   },
   "unfollowed": {
