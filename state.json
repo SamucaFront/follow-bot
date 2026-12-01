@@ -9,17 +9,12 @@
     "NazmusSayad",
     "kpopdev",
     "mohamed-oshiba",
-    "samiulcse1",
     "shahidazam2020-oss"
   ],
   "following": {
     "AhmAbd": {
       "followed_at": "2026-11-27T21:14:56+00:00",
       "source": "manual"
-    },
-    "Edouard144": {
-      "followed_at": "2026-11-27T21:14:56+00:00",
-      "source": "suggestion"
     },
     "Fabioaug": {
       "followed_at": "2026-11-27T12:15:01+00:00",
@@ -29,10 +24,6 @@
       "followed_at": "2026-11-27T12:15:01+00:00",
       "source": "preexisting"
     },
-    "gabrieledm": {
-      "followed_at": "2026-11-27T21:14:56+00:00",
-      "source": "manual"
-    },
     "kpopdev": {
       "followed_at": "2026-11-27T12:15:01+00:00",
       "source": "preexisting"
@@ -40,10 +31,6 @@
     "mohamed-oshiba": {
       "followed_at": "2026-11-27T12:15:01+00:00",
       "source": "preexisting"
-    },
-    "samiulcse1": {
-      "followed_at": "2026-11-30T01:22:20+00:00",
-      "source": "manual"
     },
     "shahidazam2020-oss": {
       "followed_at": "2026-11-30T01:22:20+00:00",
@@ -119,11 +106,16 @@
       "at": "2026-11-30T11:33:50+00:00",
       "event": "new_follower",
       "login": "NazmusSayad"
+    },
+    {
+      "at": "2026-12-01T01:59:27+00:00",
+      "event": "lost_follower",
+      "login": "samiulcse1"
     }
   ],
   "initialized": true,
-  "last_review_date": "2026-11-30",
-  "last_run_at": "2026-11-30T11:33:50+00:00",
+  "last_review_date": "2026-12-01",
+  "last_run_at": "2026-12-01T01:59:27+00:00",
   "last_suggestion_date": "2026-11-29",
   "last_suggestion_issue": 3,
   "me": "SamucaFront",
@@ -285,6 +277,10 @@
       "by": "manual",
       "unfollowed_at": "2026-11-27T21:14:56+00:00"
     },
+    "Edouard144": {
+      "by": "manual",
+      "unfollowed_at": "2026-12-01T01:59:27+00:00"
+    },
     "cursoemvideo": {
       "by": "manual",
       "unfollowed_at": "2026-11-27T21:14:56+00:00"
@@ -292,6 +288,14 @@
     "danielcs-prof": {
       "by": "manual",
       "unfollowed_at": "2026-11-27T21:14:56+00:00"
+    },
+    "gabrieledm": {
+      "by": "manual",
+      "unfollowed_at": "2026-12-01T01:59:27+00:00"
+    },
+    "samiulcse1": {
+      "by": "manual",
+      "unfollowed_at": "2026-12-01T01:59:27+00:00"
     }
   },
   "version": 1
