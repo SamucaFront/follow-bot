@@ -117,13 +117,19 @@
       "count": 6,
       "event": "suggestions_published",
       "issue": 4
+    },
+    {
+      "at": "2026-12-02T15:39:28+00:00",
+      "count": 11,
+      "event": "suggestions_published",
+      "issue": 5
     }
   ],
   "initialized": true,
-  "last_review_date": "2026-12-01",
-  "last_run_at": "2026-12-01T19:14:21+00:00",
-  "last_suggestion_date": "2026-12-01",
-  "last_suggestion_issue": 4,
+  "last_review_date": "2026-12-02",
+  "last_run_at": "2026-12-02T15:39:28+00:00",
+  "last_suggestion_date": "2026-12-02",
+  "last_suggestion_issue": 5,
   "me": "SamucaFront",
   "pending_review": null,
   "suggested": {
@@ -131,6 +137,11 @@
       "issue": 1,
       "score": 75.35,
       "suggested_at": "2026-11-27T12:15:01+00:00"
+    },
+    "Armin-parsa": {
+      "issue": 5,
+      "score": 58.81,
+      "suggested_at": "2026-12-02T15:39:28+00:00"
     },
     "ArtunKARA": {
       "issue": 4,
@@ -192,15 +203,35 @@
       "score": 75.54,
       "suggested_at": "2026-12-01T19:14:21+00:00"
     },
+    "RockySteveJobs": {
+      "issue": 5,
+      "score": 86.42,
+      "suggested_at": "2026-12-02T15:39:28+00:00"
+    },
+    "SAPTARSHI-coder": {
+      "issue": 5,
+      "score": 86.69,
+      "suggested_at": "2026-12-02T15:39:28+00:00"
+    },
     "aasimansari1": {
       "issue": 1,
       "score": 50.38,
       "suggested_at": "2026-11-27T12:15:01+00:00"
     },
+    "akobir-s": {
+      "issue": 5,
+      "score": 67.91,
+      "suggested_at": "2026-12-02T15:39:28+00:00"
+    },
     "aldrshan": {
       "issue": 2,
       "score": 49.36,
       "suggested_at": "2026-11-28T12:58:20+00:00"
+    },
+    "cryptobuks": {
+      "issue": 5,
+      "score": 49.77,
+      "suggested_at": "2026-12-02T15:39:28+00:00"
     },
     "datasifaw": {
       "issue": 1,
@@ -226,6 +257,11 @@
       "issue": 4,
       "score": 76.87,
       "suggested_at": "2026-12-01T19:14:21+00:00"
+    },
+    "frangelbarrera": {
+      "issue": 5,
+      "score": 62.17,
+      "suggested_at": "2026-12-02T15:39:28+00:00"
     },
     "gr8monk3ys": {
       "issue": 3,
@@ -257,6 +293,11 @@
       "score": 87.52,
       "suggested_at": "2026-11-28T12:58:20+00:00"
     },
+    "keithofaptos": {
+      "issue": 5,
+      "score": 63.62,
+      "suggested_at": "2026-12-02T15:39:28+00:00"
+    },
     "kidmam": {
       "issue": 1,
       "score": 57.05,
@@ -272,10 +313,20 @@
       "score": 38.38,
       "suggested_at": "2026-11-28T12:58:20+00:00"
     },
+    "miguelestradam3": {
+      "issue": 5,
+      "score": 91.6,
+      "suggested_at": "2026-12-02T15:39:28+00:00"
+    },
     "mohamedelmougy": {
       "issue": 1,
       "score": 93.44,
       "suggested_at": "2026-11-27T12:15:01+00:00"
+    },
+    "neuroradiology": {
+      "issue": 5,
+      "score": 81.68,
+      "suggested_at": "2026-12-02T15:39:28+00:00"
     },
     "rescenic": {
       "issue": 2,
@@ -291,6 +342,16 @@
       "issue": 2,
       "score": 70.28,
       "suggested_at": "2026-11-28T12:58:20+00:00"
+    },
+    "sangkyunyoon": {
+      "issue": 5,
+      "score": 58.48,
+      "suggested_at": "2026-12-02T15:39:28+00:00"
+    },
+    "techspire0924": {
+      "issue": 5,
+      "score": 77.49,
+      "suggested_at": "2026-12-02T15:39:28+00:00"
     },
     "thsuekfk2": {
       "issue": 4,
