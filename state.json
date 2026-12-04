@@ -6,16 +6,11 @@
   "followers": [
     "Fabioaug",
     "Matheussftw",
-    "NazmusSayad",
     "kpopdev",
     "mohamed-oshiba",
     "shahidazam2020-oss"
   ],
   "following": {
-    "AhmAbd": {
-      "followed_at": "2026-11-27T21:14:56+00:00",
-      "source": "manual"
-    },
     "Fabioaug": {
       "followed_at": "2026-11-27T12:15:01+00:00",
       "source": "preexisting"
@@ -129,16 +124,32 @@
       "count": 13,
       "event": "suggestions_published",
       "issue": 6
+    },
+    {
+      "at": "2026-12-04T19:02:51+00:00",
+      "event": "lost_follower",
+      "login": "NazmusSayad"
+    },
+    {
+      "at": "2026-12-04T19:02:51+00:00",
+      "count": 15,
+      "event": "suggestions_published",
+      "issue": 7
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-04",
-  "last_run_at": "2026-12-04T09:40:02+00:00",
-  "last_suggestion_date": "2026-12-03",
-  "last_suggestion_issue": 6,
+  "last_run_at": "2026-12-04T19:02:51+00:00",
+  "last_suggestion_date": "2026-12-04",
+  "last_suggestion_issue": 7,
   "me": "SamucaFront",
   "pending_review": null,
   "suggested": {
+    "365-W": {
+      "issue": 7,
+      "score": 65.11,
+      "suggested_at": "2026-12-04T19:02:51+00:00"
+    },
     "AdminRoc": {
       "issue": 6,
       "score": 75.41,
@@ -164,6 +175,11 @@
       "score": 71.12,
       "suggested_at": "2026-11-28T12:58:20+00:00"
     },
+    "BenkhiraAhmedBaderEddine1": {
+      "issue": 7,
+      "score": 62.38,
+      "suggested_at": "2026-12-04T19:02:51+00:00"
+    },
     "Bortlesboat": {
       "issue": 3,
       "score": 93.36,
@@ -188,6 +204,11 @@
       "issue": 1,
       "score": 78.02,
       "suggested_at": "2026-11-27T12:15:01+00:00"
+    },
+    "GustavoGutierrez": {
+      "issue": 7,
+      "score": 43.54,
+      "suggested_at": "2026-12-04T19:02:51+00:00"
     },
     "HiDiHo01": {
       "issue": 6,
@@ -234,10 +255,20 @@
       "score": 86.69,
       "suggested_at": "2026-12-02T15:39:28+00:00"
     },
+    "Seif-Abaza": {
+      "issue": 7,
+      "score": 46.95,
+      "suggested_at": "2026-12-04T19:02:51+00:00"
+    },
     "SidhartGautam25": {
       "issue": 6,
       "score": 74.25,
       "suggested_at": "2026-12-03T18:09:30+00:00"
+    },
+    "TheTechOddBug": {
+      "issue": 7,
+      "score": 57.75,
+      "suggested_at": "2026-12-04T19:02:51+00:00"
     },
     "aasimansari1": {
       "issue": 1,
@@ -249,6 +280,11 @@
       "score": 76.28,
       "suggested_at": "2026-12-03T18:09:30+00:00"
     },
+    "ajivatthamaka": {
+      "issue": 7,
+      "score": 65.11,
+      "suggested_at": "2026-12-04T19:02:51+00:00"
+    },
     "akobir-s": {
       "issue": 5,
       "score": 67.91,
@@ -258,6 +294,11 @@
       "issue": 2,
       "score": 49.36,
       "suggested_at": "2026-11-28T12:58:20+00:00"
+    },
+    "ariefandw": {
+      "issue": 7,
+      "score": 86.59,
+      "suggested_at": "2026-12-04T19:02:51+00:00"
     },
     "arielshakaramiro": {
       "issue": 6,
@@ -279,6 +320,11 @@
       "score": 56.44,
       "suggested_at": "2026-11-27T12:15:01+00:00"
     },
+    "demsey2": {
+      "issue": 7,
+      "score": 75.93,
+      "suggested_at": "2026-12-04T19:02:51+00:00"
+    },
     "dovvnloading": {
       "issue": 1,
       "score": 83.62,
@@ -288,6 +334,11 @@
       "issue": 2,
       "score": 62.55,
       "suggested_at": "2026-11-28T12:58:20+00:00"
+    },
+    "enkaism": {
+      "issue": 7,
+      "score": 77.3,
+      "suggested_at": "2026-12-04T19:02:51+00:00"
     },
     "entn-at": {
       "issue": 2,
@@ -308,6 +359,11 @@
       "issue": 5,
       "score": 62.17,
       "suggested_at": "2026-12-02T15:39:28+00:00"
+    },
+    "godstime-dev": {
+      "issue": 7,
+      "score": 61.08,
+      "suggested_at": "2026-12-04T19:02:51+00:00"
     },
     "gr8monk3ys": {
       "issue": 3,
@@ -359,6 +415,11 @@
       "score": 38.38,
       "suggested_at": "2026-11-28T12:58:20+00:00"
     },
+    "mennylevinski": {
+      "issue": 7,
+      "score": 79.89,
+      "suggested_at": "2026-12-04T19:02:51+00:00"
+    },
     "mhhridoy7907": {
       "issue": 6,
       "score": 90.28,
@@ -369,10 +430,20 @@
       "score": 91.6,
       "suggested_at": "2026-12-02T15:39:28+00:00"
     },
+    "miracle709": {
+      "issue": 7,
+      "score": 55.16,
+      "suggested_at": "2026-12-04T19:02:51+00:00"
+    },
     "mohamedelmougy": {
       "issue": 1,
       "score": 93.44,
       "suggested_at": "2026-11-27T12:15:01+00:00"
+    },
+    "mr-d-self-driving": {
+      "issue": 7,
+      "score": 72.87,
+      "suggested_at": "2026-12-04T19:02:51+00:00"
     },
     "mrhx01": {
       "issue": 6,
@@ -394,6 +465,11 @@
       "score": 80.05,
       "suggested_at": "2026-12-03T18:09:30+00:00"
     },
+    "pyrobit": {
+      "issue": 7,
+      "score": 37.65,
+      "suggested_at": "2026-12-04T19:02:51+00:00"
+    },
     "rescenic": {
       "issue": 2,
       "score": 89.95,
@@ -413,6 +489,11 @@
       "issue": 5,
       "score": 58.48,
       "suggested_at": "2026-12-02T15:39:28+00:00"
+    },
+    "talhaozcan": {
+      "issue": 7,
+      "score": 81.56,
+      "suggested_at": "2026-12-04T19:02:51+00:00"
     },
     "techspire0924": {
       "issue": 5,
@@ -441,6 +522,10 @@
     }
   },
   "unfollowed": {
+    "AhmAbd": {
+      "by": "manual",
+      "unfollowed_at": "2026-12-04T19:02:51+00:00"
+    },
     "AscendlyFi": {
       "by": "manual",
       "unfollowed_at": "2026-11-27T21:14:56+00:00"
