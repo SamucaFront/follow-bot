@@ -135,13 +135,19 @@
       "count": 15,
       "event": "suggestions_published",
       "issue": 7
+    },
+    {
+      "at": "2026-12-05T19:15:01+00:00",
+      "count": 5,
+      "event": "suggestions_published",
+      "issue": 8
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-05",
-  "last_run_at": "2026-12-05T10:40:45+00:00",
-  "last_suggestion_date": "2026-12-04",
-  "last_suggestion_issue": 7,
+  "last_run_at": "2026-12-05T19:15:01+00:00",
+  "last_suggestion_date": "2026-12-05",
+  "last_suggestion_issue": 8,
   "me": "SamucaFront",
   "pending_review": null,
   "suggested": {
@@ -194,6 +200,11 @@
       "issue": 1,
       "score": 90.0,
       "suggested_at": "2026-11-27T12:15:01+00:00"
+    },
+    "FinThunderstorm": {
+      "issue": 8,
+      "score": 49.84,
+      "suggested_at": "2026-12-05T19:15:01+00:00"
     },
     "FlutterSmith": {
       "issue": 2,
@@ -270,6 +281,11 @@
       "score": 57.75,
       "suggested_at": "2026-12-04T19:02:51+00:00"
     },
+    "Wlanfr3ak": {
+      "issue": 8,
+      "score": 56.54,
+      "suggested_at": "2026-12-05T19:15:01+00:00"
+    },
     "aasimansari1": {
       "issue": 1,
       "score": 50.38,
@@ -309,6 +325,11 @@
       "issue": 6,
       "score": 90.49,
       "suggested_at": "2026-12-03T18:09:30+00:00"
+    },
+    "bigmacman1129": {
+      "issue": 8,
+      "score": 77.1,
+      "suggested_at": "2026-12-05T19:15:01+00:00"
     },
     "cryptobuks": {
       "issue": 5,
@@ -425,6 +446,11 @@
       "score": 90.28,
       "suggested_at": "2026-12-03T18:09:30+00:00"
     },
+    "michaelhogg": {
+      "issue": 8,
+      "score": 72.99,
+      "suggested_at": "2026-12-05T19:15:01+00:00"
+    },
     "miguelestradam3": {
       "issue": 5,
       "score": 91.6,
@@ -489,6 +515,11 @@
       "issue": 5,
       "score": 58.48,
       "suggested_at": "2026-12-02T15:39:28+00:00"
+    },
+    "sky-admin": {
+      "issue": 8,
+      "score": 72.09,
+      "suggested_at": "2026-12-05T19:15:01+00:00"
     },
     "talhaozcan": {
       "issue": 7,
