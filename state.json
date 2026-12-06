@@ -141,13 +141,19 @@
       "count": 5,
       "event": "suggestions_published",
       "issue": 8
+    },
+    {
+      "at": "2026-12-06T17:51:35+00:00",
+      "count": 5,
+      "event": "suggestions_published",
+      "issue": 9
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-06",
-  "last_run_at": "2026-12-06T08:51:31+00:00",
-  "last_suggestion_date": "2026-12-05",
-  "last_suggestion_issue": 8,
+  "last_run_at": "2026-12-06T17:51:35+00:00",
+  "last_suggestion_date": "2026-12-06",
+  "last_suggestion_issue": 9,
   "me": "SamucaFront",
   "pending_review": null,
   "suggested": {
@@ -246,6 +252,16 @@
       "score": 50.6,
       "suggested_at": "2026-12-03T18:09:30+00:00"
     },
+    "MichaelWave369": {
+      "issue": 9,
+      "score": 70.65,
+      "suggested_at": "2026-12-06T17:51:35+00:00"
+    },
+    "MorkMindy74": {
+      "issue": 9,
+      "score": 75.37,
+      "suggested_at": "2026-12-06T17:51:35+00:00"
+    },
     "RealRadOne": {
       "issue": 3,
       "score": 62.03,
@@ -280,6 +296,11 @@
       "issue": 7,
       "score": 57.75,
       "suggested_at": "2026-12-04T19:02:51+00:00"
+    },
+    "WizardofTryout": {
+      "issue": 9,
+      "score": 75.06,
+      "suggested_at": "2026-12-06T17:51:35+00:00"
     },
     "Wlanfr3ak": {
       "issue": 8,
@@ -345,6 +366,11 @@
       "issue": 7,
       "score": 75.93,
       "suggested_at": "2026-12-04T19:02:51+00:00"
+    },
+    "difyz9": {
+      "issue": 9,
+      "score": 81.92,
+      "suggested_at": "2026-12-06T17:51:35+00:00"
     },
     "dovvnloading": {
       "issue": 1,
@@ -485,6 +511,11 @@
       "issue": 6,
       "score": 64.92,
       "suggested_at": "2026-12-03T18:09:30+00:00"
+    },
+    "ninglinLiu": {
+      "issue": 9,
+      "score": 76.47,
+      "suggested_at": "2026-12-06T17:51:35+00:00"
     },
     "ooMia": {
       "issue": 6,
