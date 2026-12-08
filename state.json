@@ -12,12 +12,21 @@
     "mohamed-oshiba",
     "mohamedelmougy",
     "shahidazam2020-oss",
-    "standardgalactic"
+    "standardgalactic",
+    "umar71-PY"
   ],
   "following": {
     "Fabioaug": {
       "followed_at": "2026-11-27T12:15:01+00:00",
       "source": "preexisting"
+    },
+    "IDouble": {
+      "followed_at": "2026-12-08T20:24:11+00:00",
+      "source": "manual"
+    },
+    "JohnMwendwa": {
+      "followed_at": "2026-12-08T20:24:11+00:00",
+      "source": "manual"
     },
     "Matheussftw": {
       "followed_at": "2026-11-27T12:15:01+00:00",
@@ -30,6 +39,10 @@
     "mohamed-oshiba": {
       "followed_at": "2026-11-27T12:15:01+00:00",
       "source": "preexisting"
+    },
+    "mohamedelmougy": {
+      "followed_at": "2026-12-08T20:24:11+00:00",
+      "source": "suggestion"
     },
     "shahidazam2020-oss": {
       "followed_at": "2026-11-30T01:22:20+00:00",
@@ -187,13 +200,42 @@
       "count": 13,
       "event": "suggestions_published",
       "issue": 10
+    },
+    {
+      "at": "2026-12-08T20:24:11+00:00",
+      "event": "followed",
+      "login": "IDouble",
+      "source": "manual"
+    },
+    {
+      "at": "2026-12-08T20:24:11+00:00",
+      "event": "followed",
+      "login": "JohnMwendwa",
+      "source": "manual"
+    },
+    {
+      "at": "2026-12-08T20:24:11+00:00",
+      "event": "followed",
+      "login": "mohamedelmougy",
+      "source": "suggestion"
+    },
+    {
+      "at": "2026-12-08T20:24:11+00:00",
+      "event": "new_follower",
+      "login": "umar71-PY"
+    },
+    {
+      "at": "2026-12-08T20:24:11+00:00",
+      "count": 14,
+      "event": "suggestions_published",
+      "issue": 11
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-08",
-  "last_run_at": "2026-12-08T07:41:26+00:00",
-  "last_suggestion_date": "2026-12-07",
-  "last_suggestion_issue": 10,
+  "last_run_at": "2026-12-08T20:24:11+00:00",
+  "last_suggestion_date": "2026-12-08",
+  "last_suggestion_issue": 11,
   "me": "SamucaFront",
   "pending_review": null,
   "suggested": {
@@ -201,6 +243,11 @@
       "issue": 7,
       "score": 65.11,
       "suggested_at": "2026-12-04T19:02:51+00:00"
+    },
+    "Abmisar": {
+      "issue": 11,
+      "score": 45.89,
+      "suggested_at": "2026-12-08T20:24:11+00:00"
     },
     "AdminRoc": {
       "issue": 6,
@@ -241,6 +288,16 @@
       "issue": 3,
       "score": 49.45,
       "suggested_at": "2026-11-29T19:13:52+00:00"
+    },
+    "Cpr4z": {
+      "issue": 11,
+      "score": 81.77,
+      "suggested_at": "2026-12-08T20:24:11+00:00"
+    },
+    "DuneArchitect": {
+      "issue": 11,
+      "score": 88.51,
+      "suggested_at": "2026-12-08T20:24:11+00:00"
     },
     "Edouard144": {
       "issue": 1,
@@ -297,10 +354,25 @@
       "score": 70.65,
       "suggested_at": "2026-12-06T17:51:35+00:00"
     },
+    "MohamedYasser343": {
+      "issue": 11,
+      "score": 64.15,
+      "suggested_at": "2026-12-08T20:24:11+00:00"
+    },
     "MorkMindy74": {
       "issue": 9,
       "score": 75.37,
       "suggested_at": "2026-12-06T17:51:35+00:00"
+    },
+    "OrnelasD-Rogers": {
+      "issue": 11,
+      "score": 82.13,
+      "suggested_at": "2026-12-08T20:24:11+00:00"
+    },
+    "RealPresidentlin": {
+      "issue": 11,
+      "score": 69.56,
+      "suggested_at": "2026-12-08T20:24:11+00:00"
     },
     "RealRadOne": {
       "issue": 3,
@@ -331,6 +403,11 @@
       "issue": 6,
       "score": 74.25,
       "suggested_at": "2026-12-03T18:09:30+00:00"
+    },
+    "SkillerCMP": {
+      "issue": 11,
+      "score": 79.13,
+      "suggested_at": "2026-12-08T20:24:11+00:00"
     },
     "TheRakeshPurohit": {
       "issue": 10,
@@ -467,6 +544,11 @@
       "score": 62.17,
       "suggested_at": "2026-12-02T15:39:28+00:00"
     },
+    "georgeboiko": {
+      "issue": 11,
+      "score": 70.2,
+      "suggested_at": "2026-12-08T20:24:11+00:00"
+    },
     "godstime-dev": {
       "issue": 7,
       "score": 61.08,
@@ -517,6 +599,11 @@
       "score": 87.52,
       "suggested_at": "2026-11-28T12:58:20+00:00"
     },
+    "kalmancito": {
+      "issue": 11,
+      "score": 64.94,
+      "suggested_at": "2026-12-08T20:24:11+00:00"
+    },
     "keithofaptos": {
       "issue": 5,
       "score": 63.62,
@@ -547,10 +634,20 @@
       "score": 51.51,
       "suggested_at": "2026-11-27T12:15:01+00:00"
     },
+    "luisan00": {
+      "issue": 11,
+      "score": 87.07,
+      "suggested_at": "2026-12-08T20:24:11+00:00"
+    },
     "m-bwela": {
       "issue": 2,
       "score": 38.38,
       "suggested_at": "2026-11-28T12:58:20+00:00"
+    },
+    "mainbsl4": {
+      "issue": 11,
+      "score": 82.91,
+      "suggested_at": "2026-12-08T20:24:11+00:00"
     },
     "mennylevinski": {
       "issue": 7,
@@ -622,6 +719,11 @@
       "score": 37.65,
       "suggested_at": "2026-12-04T19:02:51+00:00"
     },
+    "rahulsprajapati": {
+      "issue": 11,
+      "score": 84.13,
+      "suggested_at": "2026-12-08T20:24:11+00:00"
+    },
     "rescenic": {
       "issue": 2,
       "score": 89.95,
@@ -641,6 +743,11 @@
       "issue": 2,
       "score": 70.28,
       "suggested_at": "2026-11-28T12:58:20+00:00"
+    },
+    "sam-ayo": {
+      "issue": 11,
+      "score": 60.33,
+      "suggested_at": "2026-12-08T20:24:11+00:00"
     },
     "sangkyunyoon": {
       "issue": 5,
@@ -671,6 +778,11 @@
       "issue": 4,
       "score": 51.38,
       "suggested_at": "2026-12-01T19:14:21+00:00"
+    },
+    "tiredcisadmin": {
+      "issue": 11,
+      "score": 35.09,
+      "suggested_at": "2026-12-08T20:24:11+00:00"
     },
     "umogal": {
       "issue": 6,
