@@ -11,8 +11,10 @@
     "kpopdev",
     "mohamed-oshiba",
     "mohamedelmougy",
+    "rich-iannone",
     "shahidazam2020-oss",
     "standardgalactic",
+    "sungeer",
     "umar71-PY"
   ],
   "following": {
@@ -229,11 +231,21 @@
       "count": 14,
       "event": "suggestions_published",
       "issue": 11
+    },
+    {
+      "at": "2026-12-09T05:43:01+00:00",
+      "event": "new_follower",
+      "login": "rich-iannone"
+    },
+    {
+      "at": "2026-12-09T05:43:01+00:00",
+      "event": "new_follower",
+      "login": "sungeer"
     }
   ],
   "initialized": true,
-  "last_review_date": "2026-12-08",
-  "last_run_at": "2026-12-08T20:24:11+00:00",
+  "last_review_date": "2026-12-09",
+  "last_run_at": "2026-12-09T05:43:01+00:00",
   "last_suggestion_date": "2026-12-08",
   "last_suggestion_issue": 11,
   "me": "SamucaFront",
