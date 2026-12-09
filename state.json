@@ -5,12 +5,14 @@
   },
   "followers": [
     "Fabioaug",
+    "Hemraj-Adhikari",
     "IDouble",
     "JohnMwendwa",
     "Matheussftw",
     "kpopdev",
     "mohamed-oshiba",
     "mohamedelmougy",
+    "navidkmp",
     "rich-iannone",
     "shahidazam2020-oss",
     "standardgalactic",
@@ -241,13 +243,29 @@
       "at": "2026-12-09T05:43:01+00:00",
       "event": "new_follower",
       "login": "sungeer"
+    },
+    {
+      "at": "2026-12-09T20:54:17+00:00",
+      "event": "new_follower",
+      "login": "Hemraj-Adhikari"
+    },
+    {
+      "at": "2026-12-09T20:54:17+00:00",
+      "event": "new_follower",
+      "login": "navidkmp"
+    },
+    {
+      "at": "2026-12-09T20:54:17+00:00",
+      "count": 5,
+      "event": "suggestions_published",
+      "issue": 12
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-09",
-  "last_run_at": "2026-12-09T05:43:01+00:00",
-  "last_suggestion_date": "2026-12-08",
-  "last_suggestion_issue": 11,
+  "last_run_at": "2026-12-09T20:54:17+00:00",
+  "last_suggestion_date": "2026-12-09",
+  "last_suggestion_issue": 12,
   "me": "SamucaFront",
   "pending_review": null,
   "suggested": {
@@ -270,6 +288,11 @@
       "issue": 1,
       "score": 75.35,
       "suggested_at": "2026-11-27T12:15:01+00:00"
+    },
+    "Allisterh": {
+      "issue": 12,
+      "score": 66.01,
+      "suggested_at": "2026-12-09T20:54:17+00:00"
     },
     "Armin-parsa": {
       "issue": 5,
@@ -375,6 +398,11 @@
       "issue": 9,
       "score": 75.37,
       "suggested_at": "2026-12-06T17:51:35+00:00"
+    },
+    "NachoOFC": {
+      "issue": 12,
+      "score": 51.3,
+      "suggested_at": "2026-12-09T20:54:17+00:00"
     },
     "OrnelasD-Rogers": {
       "issue": 11,
@@ -515,6 +543,11 @@
       "issue": 9,
       "score": 81.92,
       "suggested_at": "2026-12-06T17:51:35+00:00"
+    },
+    "dmaulikr": {
+      "issue": 12,
+      "score": 75.88,
+      "suggested_at": "2026-12-09T20:54:17+00:00"
     },
     "dovvnloading": {
       "issue": 1,
@@ -766,6 +799,11 @@
       "score": 58.48,
       "suggested_at": "2026-12-02T15:39:28+00:00"
     },
+    "shalevy1": {
+      "issue": 12,
+      "score": 50.21,
+      "suggested_at": "2026-12-09T20:54:17+00:00"
+    },
     "sky-admin": {
       "issue": 8,
       "score": 72.09,
@@ -775,6 +813,11 @@
       "issue": 10,
       "score": 53.41,
       "suggested_at": "2026-12-07T21:51:35+00:00"
+    },
+    "suryatmodulus": {
+      "issue": 12,
+      "score": 73.9,
+      "suggested_at": "2026-12-09T20:54:17+00:00"
     },
     "talhaozcan": {
       "issue": 7,
