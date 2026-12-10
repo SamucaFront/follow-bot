@@ -9,10 +9,12 @@
     "IDouble",
     "JohnMwendwa",
     "Matheussftw",
+    "adiletpn",
+    "bmxv",
+    "engrshuvodas",
     "kpopdev",
     "mohamed-oshiba",
     "mohamedelmougy",
-    "navidkmp",
     "rich-iannone",
     "shahidazam2020-oss",
     "standardgalactic",
@@ -259,11 +261,31 @@
       "count": 5,
       "event": "suggestions_published",
       "issue": 12
+    },
+    {
+      "at": "2026-12-10T09:34:13+00:00",
+      "event": "new_follower",
+      "login": "adiletpn"
+    },
+    {
+      "at": "2026-12-10T09:34:13+00:00",
+      "event": "new_follower",
+      "login": "bmxv"
+    },
+    {
+      "at": "2026-12-10T09:34:13+00:00",
+      "event": "new_follower",
+      "login": "engrshuvodas"
+    },
+    {
+      "at": "2026-12-10T09:34:13+00:00",
+      "event": "lost_follower",
+      "login": "navidkmp"
     }
   ],
   "initialized": true,
-  "last_review_date": "2026-12-09",
-  "last_run_at": "2026-12-09T20:54:17+00:00",
+  "last_review_date": "2026-12-10",
+  "last_run_at": "2026-12-10T09:34:13+00:00",
   "last_suggestion_date": "2026-12-09",
   "last_suggestion_issue": 12,
   "me": "SamucaFront",
