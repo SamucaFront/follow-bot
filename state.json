@@ -12,6 +12,7 @@
     "adiletpn",
     "bmxv",
     "engrshuvodas",
+    "hector6933",
     "kpopdev",
     "mohamed-oshiba",
     "mohamedelmougy",
@@ -19,12 +20,17 @@
     "shahidazam2020-oss",
     "standardgalactic",
     "sungeer",
+    "temptypo",
     "umar71-PY"
   ],
   "following": {
     "Fabioaug": {
       "followed_at": "2026-11-27T12:15:01+00:00",
       "source": "preexisting"
+    },
+    "Hemraj-Adhikari": {
+      "followed_at": "2026-12-11T03:25:09+00:00",
+      "source": "manual"
     },
     "IDouble": {
       "followed_at": "2026-12-08T20:24:11+00:00",
@@ -38,6 +44,22 @@
       "followed_at": "2026-11-27T12:15:01+00:00",
       "source": "preexisting"
     },
+    "adiletpn": {
+      "followed_at": "2026-12-11T03:25:09+00:00",
+      "source": "manual"
+    },
+    "bmxv": {
+      "followed_at": "2026-12-11T03:25:09+00:00",
+      "source": "manual"
+    },
+    "engrshuvodas": {
+      "followed_at": "2026-12-11T03:25:09+00:00",
+      "source": "manual"
+    },
+    "hector6933": {
+      "followed_at": "2026-12-11T03:25:09+00:00",
+      "source": "manual"
+    },
     "kpopdev": {
       "followed_at": "2026-11-27T12:15:01+00:00",
       "source": "preexisting"
@@ -50,12 +72,24 @@
       "followed_at": "2026-12-08T20:24:11+00:00",
       "source": "suggestion"
     },
+    "rich-iannone": {
+      "followed_at": "2026-12-11T03:25:09+00:00",
+      "source": "manual"
+    },
     "shahidazam2020-oss": {
       "followed_at": "2026-11-30T01:22:20+00:00",
       "source": "manual"
     },
     "standardgalactic": {
       "followed_at": "2026-12-07T00:12:28+00:00",
+      "source": "manual"
+    },
+    "sungeer": {
+      "followed_at": "2026-12-11T03:25:09+00:00",
+      "source": "manual"
+    },
+    "umar71-PY": {
+      "followed_at": "2026-12-11T03:25:09+00:00",
       "source": "manual"
     }
   },
@@ -281,11 +315,69 @@
       "at": "2026-12-10T09:34:13+00:00",
       "event": "lost_follower",
       "login": "navidkmp"
+    },
+    {
+      "at": "2026-12-11T03:25:09+00:00",
+      "event": "followed",
+      "login": "Hemraj-Adhikari",
+      "source": "manual"
+    },
+    {
+      "at": "2026-12-11T03:25:09+00:00",
+      "event": "followed",
+      "login": "adiletpn",
+      "source": "manual"
+    },
+    {
+      "at": "2026-12-11T03:25:09+00:00",
+      "event": "followed",
+      "login": "bmxv",
+      "source": "manual"
+    },
+    {
+      "at": "2026-12-11T03:25:09+00:00",
+      "event": "followed",
+      "login": "engrshuvodas",
+      "source": "manual"
+    },
+    {
+      "at": "2026-12-11T03:25:09+00:00",
+      "event": "followed",
+      "login": "hector6933",
+      "source": "manual"
+    },
+    {
+      "at": "2026-12-11T03:25:09+00:00",
+      "event": "followed",
+      "login": "rich-iannone",
+      "source": "manual"
+    },
+    {
+      "at": "2026-12-11T03:25:09+00:00",
+      "event": "followed",
+      "login": "sungeer",
+      "source": "manual"
+    },
+    {
+      "at": "2026-12-11T03:25:09+00:00",
+      "event": "followed",
+      "login": "umar71-PY",
+      "source": "manual"
+    },
+    {
+      "at": "2026-12-11T03:25:09+00:00",
+      "event": "new_follower",
+      "login": "hector6933"
+    },
+    {
+      "at": "2026-12-11T03:25:09+00:00",
+      "event": "new_follower",
+      "login": "temptypo"
     }
   ],
   "initialized": true,
-  "last_review_date": "2026-12-10",
-  "last_run_at": "2026-12-10T09:34:13+00:00",
+  "last_review_date": "2026-12-11",
+  "last_run_at": "2026-12-11T03:25:09+00:00",
   "last_suggestion_date": "2026-12-09",
   "last_suggestion_issue": 12,
   "me": "SamucaFront",
