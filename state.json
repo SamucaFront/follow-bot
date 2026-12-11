@@ -14,6 +14,7 @@
     "engrshuvodas",
     "hector6933",
     "kpopdev",
+    "md-abu-kayser",
     "mohamed-oshiba",
     "mohamedelmougy",
     "rich-iannone",
@@ -64,6 +65,10 @@
       "followed_at": "2026-11-27T12:15:01+00:00",
       "source": "preexisting"
     },
+    "md-abu-kayser": {
+      "followed_at": "2026-12-11T20:50:42+00:00",
+      "source": "manual"
+    },
     "mohamed-oshiba": {
       "followed_at": "2026-11-27T12:15:01+00:00",
       "source": "preexisting"
@@ -86,6 +91,10 @@
     },
     "sungeer": {
       "followed_at": "2026-12-11T03:25:09+00:00",
+      "source": "manual"
+    },
+    "temptypo": {
+      "followed_at": "2026-12-11T20:50:42+00:00",
       "source": "manual"
     },
     "umar71-PY": {
@@ -373,20 +382,53 @@
       "at": "2026-12-11T03:25:09+00:00",
       "event": "new_follower",
       "login": "temptypo"
+    },
+    {
+      "at": "2026-12-11T20:50:42+00:00",
+      "event": "followed",
+      "login": "md-abu-kayser",
+      "source": "manual"
+    },
+    {
+      "at": "2026-12-11T20:50:42+00:00",
+      "event": "followed",
+      "login": "temptypo",
+      "source": "manual"
+    },
+    {
+      "at": "2026-12-11T20:50:42+00:00",
+      "event": "new_follower",
+      "login": "md-abu-kayser"
+    },
+    {
+      "at": "2026-12-11T20:50:42+00:00",
+      "count": 9,
+      "event": "suggestions_published",
+      "issue": 13
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-11",
-  "last_run_at": "2026-12-11T03:25:09+00:00",
-  "last_suggestion_date": "2026-12-09",
-  "last_suggestion_issue": 12,
+  "last_run_at": "2026-12-11T20:50:42+00:00",
+  "last_suggestion_date": "2026-12-11",
+  "last_suggestion_issue": 13,
   "me": "SamucaFront",
   "pending_review": null,
   "suggested": {
+    "0xrifai": {
+      "issue": 13,
+      "score": 77.15,
+      "suggested_at": "2026-12-11T20:50:42+00:00"
+    },
     "365-W": {
       "issue": 7,
       "score": 65.11,
       "suggested_at": "2026-12-04T19:02:51+00:00"
+    },
+    "A7mad-Magdy77": {
+      "issue": 13,
+      "score": 40.13,
+      "suggested_at": "2026-12-11T20:50:42+00:00"
     },
     "Abmisar": {
       "issue": 11,
@@ -548,6 +590,11 @@
       "score": 86.69,
       "suggested_at": "2026-12-02T15:39:28+00:00"
     },
+    "ScorpiusDraconis83": {
+      "issue": 13,
+      "score": 66.63,
+      "suggested_at": "2026-12-11T20:50:42+00:00"
+    },
     "Seif-Abaza": {
       "issue": 7,
       "score": 46.95,
@@ -573,6 +620,11 @@
       "score": 57.75,
       "suggested_at": "2026-12-04T19:02:51+00:00"
     },
+    "Tyagiquamar": {
+      "issue": 13,
+      "score": 65.12,
+      "suggested_at": "2026-12-11T20:50:42+00:00"
+    },
     "WizardofTryout": {
       "issue": 9,
       "score": 75.06,
@@ -582,6 +634,11 @@
       "issue": 8,
       "score": 56.54,
       "suggested_at": "2026-12-05T19:15:01+00:00"
+    },
+    "Yash-Kavaiya": {
+      "issue": 13,
+      "score": 71.96,
+      "suggested_at": "2026-12-11T20:50:42+00:00"
     },
     "aasimansari1": {
       "issue": 1,
@@ -698,10 +755,20 @@
       "score": 76.87,
       "suggested_at": "2026-12-01T19:14:21+00:00"
     },
+    "fbiego": {
+      "issue": 13,
+      "score": 57.07,
+      "suggested_at": "2026-12-11T20:50:42+00:00"
+    },
     "frangelbarrera": {
       "issue": 5,
       "score": 62.17,
       "suggested_at": "2026-12-02T15:39:28+00:00"
+    },
+    "gabrieljcoutinho": {
+      "issue": 13,
+      "score": 10.01,
+      "suggested_at": "2026-12-11T20:50:42+00:00"
     },
     "georgeboiko": {
       "issue": 11,
@@ -863,6 +930,11 @@
       "score": 76.47,
       "suggested_at": "2026-12-06T17:51:35+00:00"
     },
+    "niptv": {
+      "issue": 13,
+      "score": 68.09,
+      "suggested_at": "2026-12-11T20:50:42+00:00"
+    },
     "ooMia": {
       "issue": 6,
       "score": 80.05,
@@ -917,6 +989,11 @@
       "issue": 12,
       "score": 50.21,
       "suggested_at": "2026-12-09T20:54:17+00:00"
+    },
+    "sigco3111": {
+      "issue": 13,
+      "score": 56.5,
+      "suggested_at": "2026-12-11T20:50:42+00:00"
     },
     "sky-admin": {
       "issue": 8,
