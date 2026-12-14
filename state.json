@@ -17,7 +17,6 @@
     "louisahmar02",
     "md-abu-kayser",
     "mohamed-oshiba",
-    "mohamedelmougy",
     "rich-iannone",
     "ruturaj-018",
     "shahidazam2020-oss",
@@ -433,11 +432,16 @@
       "count": 7,
       "event": "suggestions_published",
       "issue": 14
+    },
+    {
+      "at": "2026-12-14T07:51:26+00:00",
+      "event": "lost_follower",
+      "login": "mohamedelmougy"
     }
   ],
   "initialized": true,
-  "last_review_date": "2026-12-13",
-  "last_run_at": "2026-12-13T17:37:04+00:00",
+  "last_review_date": "2026-12-14",
+  "last_run_at": "2026-12-14T07:51:26+00:00",
   "last_suggestion_date": "2026-12-13",
   "last_suggestion_issue": 14,
   "me": "SamucaFront",
