@@ -12,13 +12,13 @@
     "adiletpn",
     "bmxv",
     "engrshuvodas",
+    "gamemann",
     "hector6933",
     "kpopdev",
     "louisahmar02",
     "md-abu-kayser",
     "mohamed-oshiba",
     "rich-iannone",
-    "ruturaj-018",
     "shahidazam2020-oss",
     "standardgalactic",
     "sungeer",
@@ -56,6 +56,10 @@
     },
     "engrshuvodas": {
       "followed_at": "2026-12-11T03:25:09+00:00",
+      "source": "manual"
+    },
+    "gamemann": {
+      "followed_at": "2026-12-15T05:03:36+00:00",
       "source": "manual"
     },
     "hector6933": {
@@ -437,11 +441,27 @@
       "at": "2026-12-14T07:51:26+00:00",
       "event": "lost_follower",
       "login": "mohamedelmougy"
+    },
+    {
+      "at": "2026-12-15T05:03:36+00:00",
+      "event": "followed",
+      "login": "gamemann",
+      "source": "manual"
+    },
+    {
+      "at": "2026-12-15T05:03:36+00:00",
+      "event": "new_follower",
+      "login": "gamemann"
+    },
+    {
+      "at": "2026-12-15T05:03:36+00:00",
+      "event": "lost_follower",
+      "login": "ruturaj-018"
     }
   ],
   "initialized": true,
-  "last_review_date": "2026-12-14",
-  "last_run_at": "2026-12-14T07:51:26+00:00",
+  "last_review_date": "2026-12-15",
+  "last_run_at": "2026-12-15T05:03:36+00:00",
   "last_suggestion_date": "2026-12-13",
   "last_suggestion_issue": 14,
   "me": "SamucaFront",
