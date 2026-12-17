@@ -469,13 +469,19 @@
       "count": 18,
       "event": "suggestions_published",
       "issue": 15
+    },
+    {
+      "at": "2026-12-17T16:32:03+00:00",
+      "count": 5,
+      "event": "suggestions_published",
+      "issue": 16
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-17",
-  "last_run_at": "2026-12-17T09:46:08+00:00",
-  "last_suggestion_date": "2026-12-16",
-  "last_suggestion_issue": 15,
+  "last_run_at": "2026-12-17T16:32:03+00:00",
+  "last_suggestion_date": "2026-12-17",
+  "last_suggestion_issue": 16,
   "me": "SamucaFront",
   "pending_review": null,
   "suggested": {
@@ -543,6 +549,11 @@
       "issue": 3,
       "score": 93.36,
       "suggested_at": "2026-11-29T19:13:52+00:00"
+    },
+    "BunsDev": {
+      "issue": 16,
+      "score": 75.87,
+      "suggested_at": "2026-12-17T16:32:03+00:00"
     },
     "CDatarET": {
       "issue": 3,
@@ -629,10 +640,20 @@
       "score": 64.15,
       "suggested_at": "2026-12-08T20:24:11+00:00"
     },
+    "Momijiichigo": {
+      "issue": 16,
+      "score": 67.6,
+      "suggested_at": "2026-12-17T16:32:03+00:00"
+    },
     "MorkMindy74": {
       "issue": 9,
       "score": 75.37,
       "suggested_at": "2026-12-06T17:51:35+00:00"
+    },
+    "MuharremOkutan": {
+      "issue": 16,
+      "score": 44.63,
+      "suggested_at": "2026-12-17T16:32:03+00:00"
     },
     "NachoOFC": {
       "issue": 12,
@@ -989,6 +1010,11 @@
       "score": 42.39,
       "suggested_at": "2026-12-07T21:51:35+00:00"
     },
+    "lcsouzamenezes": {
+      "issue": 16,
+      "score": 55.09,
+      "suggested_at": "2026-12-17T16:32:03+00:00"
+    },
     "lshariprasad": {
       "issue": 1,
       "score": 51.51,
@@ -1098,6 +1124,11 @@
       "issue": 7,
       "score": 37.65,
       "suggested_at": "2026-12-04T19:02:51+00:00"
+    },
+    "pysocrates": {
+      "issue": 16,
+      "score": 72.01,
+      "suggested_at": "2026-12-17T16:32:03+00:00"
     },
     "rahulsprajapati": {
       "issue": 11,
