@@ -12,6 +12,7 @@
     "adiletpn",
     "bmxv",
     "engrshuvodas",
+    "francescaClementine",
     "gamemann",
     "hector6933",
     "kpopdev",
@@ -481,11 +482,16 @@
       "count": 13,
       "event": "suggestions_published",
       "issue": 17
+    },
+    {
+      "at": "2026-12-18T18:52:44+00:00",
+      "event": "new_follower",
+      "login": "francescaClementine"
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-18",
-  "last_run_at": "2026-12-18T13:50:36+00:00",
+  "last_run_at": "2026-12-18T18:52:44+00:00",
   "last_suggestion_date": "2026-12-18",
   "last_suggestion_issue": 17,
   "me": "SamucaFront",
