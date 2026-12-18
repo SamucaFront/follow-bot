@@ -475,13 +475,19 @@
       "count": 5,
       "event": "suggestions_published",
       "issue": 16
+    },
+    {
+      "at": "2026-12-18T13:50:36+00:00",
+      "count": 13,
+      "event": "suggestions_published",
+      "issue": 17
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-18",
-  "last_run_at": "2026-12-18T06:33:31+00:00",
-  "last_suggestion_date": "2026-12-17",
-  "last_suggestion_issue": 16,
+  "last_run_at": "2026-12-18T13:50:36+00:00",
+  "last_suggestion_date": "2026-12-18",
+  "last_suggestion_issue": 17,
   "me": "SamucaFront",
   "pending_review": null,
   "suggested": {
@@ -700,6 +706,11 @@
       "score": 46.95,
       "suggested_at": "2026-12-04T19:02:51+00:00"
     },
+    "ShrutiSingh04503": {
+      "issue": 17,
+      "score": 54.43,
+      "suggested_at": "2026-12-18T13:50:36+00:00"
+    },
     "SidhartGautam25": {
       "issue": 6,
       "score": 74.25,
@@ -840,6 +851,11 @@
       "score": 75.93,
       "suggested_at": "2026-12-04T19:02:51+00:00"
     },
+    "dianaseh": {
+      "issue": 17,
+      "score": 43.45,
+      "suggested_at": "2026-12-18T13:50:36+00:00"
+    },
     "difyz9": {
       "issue": 9,
       "score": 81.92,
@@ -895,6 +911,11 @@
       "score": 57.07,
       "suggested_at": "2026-12-11T20:50:42+00:00"
     },
+    "fireae": {
+      "issue": 17,
+      "score": 74.1,
+      "suggested_at": "2026-12-18T13:50:36+00:00"
+    },
     "frangelbarrera": {
       "issue": 5,
       "score": 62.17,
@@ -909,6 +930,11 @@
       "issue": 15,
       "score": 46.69,
       "suggested_at": "2026-12-16T12:22:20+00:00"
+    },
+    "gemacjr": {
+      "issue": 17,
+      "score": 36.75,
+      "suggested_at": "2026-12-18T13:50:36+00:00"
     },
     "georgeboiko": {
       "issue": 11,
@@ -940,6 +966,11 @@
       "score": 80.98,
       "suggested_at": "2026-12-07T21:51:35+00:00"
     },
+    "hang-in": {
+      "issue": 17,
+      "score": 81.41,
+      "suggested_at": "2026-12-18T13:50:36+00:00"
+    },
     "haythamhakim": {
       "issue": 3,
       "score": 69.57,
@@ -970,6 +1001,11 @@
       "score": 87.52,
       "suggested_at": "2026-11-28T12:58:20+00:00"
     },
+    "jtang25": {
+      "issue": 17,
+      "score": 86.67,
+      "suggested_at": "2026-12-18T13:50:36+00:00"
+    },
     "kalmancito": {
       "issue": 11,
       "score": 64.94,
@@ -989,6 +1025,11 @@
       "issue": 10,
       "score": 40.27,
       "suggested_at": "2026-12-07T21:51:35+00:00"
+    },
+    "khorevaa": {
+      "issue": 17,
+      "score": 28.14,
+      "suggested_at": "2026-12-18T13:50:36+00:00"
     },
     "kidmam": {
       "issue": 1,
@@ -1070,6 +1111,11 @@
       "score": 55.16,
       "suggested_at": "2026-12-04T19:02:51+00:00"
     },
+    "mirr-x": {
+      "issue": 17,
+      "score": 62.15,
+      "suggested_at": "2026-12-18T13:50:36+00:00"
+    },
     "mohamedelmougy": {
       "issue": 1,
       "score": 93.44,
@@ -1089,6 +1135,11 @@
       "issue": 6,
       "score": 89.95,
       "suggested_at": "2026-12-03T18:09:30+00:00"
+    },
+    "narminisgandarova": {
+      "issue": 17,
+      "score": 69.71,
+      "suggested_at": "2026-12-18T13:50:36+00:00"
     },
     "neuroradiology": {
       "issue": 5,
@@ -1115,6 +1166,16 @@
       "score": 80.05,
       "suggested_at": "2026-12-03T18:09:30+00:00"
     },
+    "papiguy": {
+      "issue": 17,
+      "score": 67.69,
+      "suggested_at": "2026-12-18T13:50:36+00:00"
+    },
+    "pengjinning": {
+      "issue": 17,
+      "score": 78.51,
+      "suggested_at": "2026-12-18T13:50:36+00:00"
+    },
     "pranshuchittora": {
       "issue": 10,
       "score": 69.42,
@@ -1134,6 +1195,11 @@
       "issue": 11,
       "score": 84.13,
       "suggested_at": "2026-12-08T20:24:11+00:00"
+    },
+    "rakesh-mohanta": {
+      "issue": 17,
+      "score": 31.58,
+      "suggested_at": "2026-12-18T13:50:36+00:00"
     },
     "rescenic": {
       "issue": 2,
@@ -1254,6 +1320,11 @@
       "issue": 15,
       "score": 41.03,
       "suggested_at": "2026-12-16T12:22:20+00:00"
+    },
+    "yaowenqiang": {
+      "issue": 17,
+      "score": 76.3,
+      "suggested_at": "2026-12-18T13:50:36+00:00"
     },
     "yashodhank": {
       "issue": 14,
