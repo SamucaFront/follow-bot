@@ -505,15 +505,29 @@
       "count": 9,
       "event": "suggestions_published",
       "issue": 19
+    },
+    {
+      "at": "2026-12-21T01:15:51+00:00",
+      "count": 1,
+      "event": "review_opened",
+      "issue": 20
     }
   ],
   "initialized": true,
-  "last_review_date": "2026-12-20",
-  "last_run_at": "2026-12-20T21:35:19+00:00",
+  "last_review_date": "2026-12-21",
+  "last_run_at": "2026-12-21T01:15:51+00:00",
   "last_suggestion_date": "2026-12-20",
   "last_suggestion_issue": 19,
   "me": "SamucaFront",
-  "pending_review": null,
+  "pending_review": {
+    "approved_at": null,
+    "created_at": "2026-12-21T01:15:51+00:00",
+    "done": [],
+    "issue": 20,
+    "logins": [
+      "ruturaj-018"
+    ]
+  },
   "suggested": {
     "0xrifai": {
       "issue": 13,
