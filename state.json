@@ -16,7 +16,6 @@
     "francescaClementine",
     "gamemann",
     "hector6933",
-    "kpopdev",
     "louisahmar02",
     "md-abu-kayser",
     "mohamed-oshiba",
@@ -70,10 +69,6 @@
     "hector6933": {
       "followed_at": "2026-12-11T03:25:09+00:00",
       "source": "manual"
-    },
-    "kpopdev": {
-      "followed_at": "2026-11-27T12:15:01+00:00",
-      "source": "preexisting"
     },
     "md-abu-kayser": {
       "followed_at": "2026-12-11T20:50:42+00:00",
@@ -529,13 +524,24 @@
       "at": "2026-12-22T00:33:09+00:00",
       "event": "new_follower",
       "login": "chiissuu"
+    },
+    {
+      "at": "2026-12-22T15:52:18+00:00",
+      "event": "lost_follower",
+      "login": "kpopdev"
+    },
+    {
+      "at": "2026-12-22T15:52:18+00:00",
+      "count": 9,
+      "event": "suggestions_published",
+      "issue": 22
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-21",
-  "last_run_at": "2026-12-22T07:31:45+00:00",
-  "last_suggestion_date": "2026-12-21",
-  "last_suggestion_issue": 21,
+  "last_run_at": "2026-12-22T15:52:18+00:00",
+  "last_suggestion_date": "2026-12-22",
+  "last_suggestion_issue": 22,
   "me": "SamucaFront",
   "pending_review": {
     "approved_at": null,
@@ -967,10 +973,25 @@
       "score": 57.24,
       "suggested_at": "2026-12-13T17:37:04+00:00"
     },
+    "changjiashuai": {
+      "issue": 22,
+      "score": 65.68,
+      "suggested_at": "2026-12-22T15:52:18+00:00"
+    },
     "charandas": {
       "issue": 21,
       "score": 57.97,
       "suggested_at": "2026-12-21T17:54:14+00:00"
+    },
+    "codeyu": {
+      "issue": 22,
+      "score": 92.22,
+      "suggested_at": "2026-12-22T15:52:18+00:00"
+    },
+    "colemancda": {
+      "issue": 22,
+      "score": 90.67,
+      "suggested_at": "2026-12-22T15:52:18+00:00"
     },
     "colinkiama": {
       "issue": 15,
@@ -1127,6 +1148,11 @@
       "score": 75.67,
       "suggested_at": "2026-11-29T19:13:52+00:00"
     },
+    "gyc567": {
+      "issue": 22,
+      "score": 46.19,
+      "suggested_at": "2026-12-22T15:52:18+00:00"
+    },
     "habibtalib": {
       "issue": 10,
       "score": 48.18,
@@ -1147,6 +1173,11 @@
       "score": 69.57,
       "suggested_at": "2026-11-29T19:13:52+00:00"
     },
+    "hien": {
+      "issue": 22,
+      "score": 51.33,
+      "suggested_at": "2026-12-22T15:52:18+00:00"
+    },
     "hillaryke": {
       "issue": 4,
       "score": 71.92,
@@ -1161,6 +1192,11 @@
       "issue": 21,
       "score": 70.88,
       "suggested_at": "2026-12-21T17:54:14+00:00"
+    },
+    "jabastien": {
+      "issue": 22,
+      "score": 48.79,
+      "suggested_at": "2026-12-22T15:52:18+00:00"
     },
     "jasinco": {
       "issue": 21,
@@ -1512,6 +1548,11 @@
       "score": 77.2,
       "suggested_at": "2026-12-13T17:37:04+00:00"
     },
+    "soenneker": {
+      "issue": 22,
+      "score": 65.16,
+      "suggested_at": "2026-12-22T15:52:18+00:00"
+    },
     "solos": {
       "issue": 21,
       "score": 87.79,
@@ -1556,6 +1597,16 @@
       "issue": 19,
       "score": 63.93,
       "suggested_at": "2026-12-20T13:17:13+00:00"
+    },
+    "thecocce": {
+      "issue": 22,
+      "score": 51.32,
+      "suggested_at": "2026-12-22T15:52:18+00:00"
+    },
+    "thomasdarimont": {
+      "issue": 22,
+      "score": 81.18,
+      "suggested_at": "2026-12-22T15:52:18+00:00"
     },
     "thsuekfk2": {
       "issue": 4,
@@ -1642,6 +1693,10 @@
     "gabrieledm": {
       "by": "manual",
       "unfollowed_at": "2026-12-01T01:59:27+00:00"
+    },
+    "kpopdev": {
+      "by": "manual",
+      "unfollowed_at": "2026-12-22T15:52:18+00:00"
     },
     "samiulcse1": {
       "by": "manual",
