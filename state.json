@@ -11,6 +11,7 @@
     "Matheussftw",
     "adiletpn",
     "bmxv",
+    "chiissuu",
     "engrshuvodas",
     "francescaClementine",
     "gamemann",
@@ -523,11 +524,16 @@
       "count": 16,
       "event": "suggestions_published",
       "issue": 21
+    },
+    {
+      "at": "2026-12-22T00:33:09+00:00",
+      "event": "new_follower",
+      "login": "chiissuu"
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-21",
-  "last_run_at": "2026-12-21T17:54:14+00:00",
+  "last_run_at": "2026-12-22T00:33:09+00:00",
   "last_suggestion_date": "2026-12-21",
   "last_suggestion_issue": 21,
   "me": "SamucaFront",
