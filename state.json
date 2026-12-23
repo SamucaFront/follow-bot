@@ -535,13 +535,19 @@
       "count": 9,
       "event": "suggestions_published",
       "issue": 22
+    },
+    {
+      "at": "2026-12-23T17:15:08+00:00",
+      "count": 10,
+      "event": "suggestions_published",
+      "issue": 23
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-21",
-  "last_run_at": "2026-12-23T09:56:12+00:00",
-  "last_suggestion_date": "2026-12-22",
-  "last_suggestion_issue": 22,
+  "last_run_at": "2026-12-23T17:15:08+00:00",
+  "last_suggestion_date": "2026-12-23",
+  "last_suggestion_issue": 23,
   "me": "SamucaFront",
   "pending_review": {
     "approved_at": null,
@@ -733,6 +739,11 @@
       "score": 69.8,
       "suggested_at": "2026-12-19T14:08:25+00:00"
     },
+    "Mau-MR": {
+      "issue": 23,
+      "score": 54.28,
+      "suggested_at": "2026-12-23T17:15:08+00:00"
+    },
     "MaxMax2016": {
       "issue": 18,
       "score": 50.51,
@@ -837,6 +848,11 @@
       "issue": 6,
       "score": 74.25,
       "suggested_at": "2026-12-03T18:09:30+00:00"
+    },
+    "Sikandar-Nadaf": {
+      "issue": 23,
+      "score": 47.36,
+      "suggested_at": "2026-12-23T17:15:08+00:00"
     },
     "SkillerCMP": {
       "issue": 11,
@@ -973,6 +989,11 @@
       "score": 57.24,
       "suggested_at": "2026-12-13T17:37:04+00:00"
     },
+    "cbix": {
+      "issue": 23,
+      "score": 79.62,
+      "suggested_at": "2026-12-23T17:15:08+00:00"
+    },
     "changjiashuai": {
       "issue": 22,
       "score": 65.68,
@@ -1023,6 +1044,11 @@
       "score": 75.93,
       "suggested_at": "2026-12-04T19:02:51+00:00"
     },
+    "dertin": {
+      "issue": 23,
+      "score": 61.31,
+      "suggested_at": "2026-12-23T17:15:08+00:00"
+    },
     "destenson": {
       "issue": 18,
       "score": 59.74,
@@ -1057,6 +1083,11 @@
       "issue": 18,
       "score": 85.61,
       "suggested_at": "2026-12-19T14:08:25+00:00"
+    },
+    "edlgg": {
+      "issue": 23,
+      "score": 68.98,
+      "suggested_at": "2026-12-23T17:15:08+00:00"
     },
     "elatoskinas": {
       "issue": 15,
@@ -1148,6 +1179,11 @@
       "score": 75.67,
       "suggested_at": "2026-11-29T19:13:52+00:00"
     },
+    "gustavobertoi": {
+      "issue": 23,
+      "score": 46.93,
+      "suggested_at": "2026-12-23T17:15:08+00:00"
+    },
     "gyc567": {
       "issue": 22,
       "score": 46.19,
@@ -1172,6 +1208,11 @@
       "issue": 3,
       "score": 69.57,
       "suggested_at": "2026-11-29T19:13:52+00:00"
+    },
+    "hessamhz": {
+      "issue": 23,
+      "score": 49.34,
+      "suggested_at": "2026-12-23T17:15:08+00:00"
     },
     "hien": {
       "issue": 22,
@@ -1292,6 +1333,11 @@
       "issue": 19,
       "score": 64.33,
       "suggested_at": "2026-12-20T13:17:13+00:00"
+    },
+    "laynepenney": {
+      "issue": 23,
+      "score": 55.42,
+      "suggested_at": "2026-12-23T17:15:08+00:00"
     },
     "lcsouzamenezes": {
       "issue": 16,
@@ -1523,6 +1569,11 @@
       "score": 58.48,
       "suggested_at": "2026-12-02T15:39:28+00:00"
     },
+    "shahsagarm": {
+      "issue": 23,
+      "score": 61.88,
+      "suggested_at": "2026-12-23T17:15:08+00:00"
+    },
     "shalevy1": {
       "issue": 12,
       "score": 50.21,
@@ -1602,6 +1653,11 @@
       "issue": 22,
       "score": 51.32,
       "suggested_at": "2026-12-22T15:52:18+00:00"
+    },
+    "thienandangthanh": {
+      "issue": 23,
+      "score": 63.74,
+      "suggested_at": "2026-12-23T17:15:08+00:00"
     },
     "thomasdarimont": {
       "issue": 22,
