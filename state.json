@@ -559,13 +559,19 @@
       "at": "2026-12-25T03:04:37+00:00",
       "event": "new_follower",
       "login": "raxwqx"
+    },
+    {
+      "at": "2026-12-25T17:44:20+00:00",
+      "count": 4,
+      "event": "suggestions_published",
+      "issue": 25
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-21",
-  "last_run_at": "2026-12-25T10:28:13+00:00",
-  "last_suggestion_date": "2026-12-24",
-  "last_suggestion_issue": 24,
+  "last_run_at": "2026-12-25T17:44:20+00:00",
+  "last_suggestion_date": "2026-12-25",
+  "last_suggestion_issue": 25,
   "me": "SamucaFront",
   "pending_review": {
     "approved_at": null,
@@ -1072,6 +1078,11 @@
       "score": 49.77,
       "suggested_at": "2026-12-02T15:39:28+00:00"
     },
+    "cyp0633": {
+      "issue": 25,
+      "score": 64.15,
+      "suggested_at": "2026-12-25T17:44:20+00:00"
+    },
     "dahabdev": {
       "issue": 19,
       "score": 50.82,
@@ -1121,6 +1132,11 @@
       "issue": 12,
       "score": 75.88,
       "suggested_at": "2026-12-09T20:54:17+00:00"
+    },
+    "dorucioclea": {
+      "issue": 25,
+      "score": 51.58,
+      "suggested_at": "2026-12-25T17:44:20+00:00"
     },
     "dovvnloading": {
       "issue": 1,
@@ -1276,6 +1292,11 @@
       "issue": 4,
       "score": 71.92,
       "suggested_at": "2026-12-01T19:14:21+00:00"
+    },
+    "hirajanwin": {
+      "issue": 25,
+      "score": 77.71,
+      "suggested_at": "2026-12-25T17:44:20+00:00"
     },
     "hotcoding85": {
       "issue": 1,
@@ -1741,6 +1762,11 @@
       "issue": 11,
       "score": 35.09,
       "suggested_at": "2026-12-08T20:24:11+00:00"
+    },
+    "tyanyuy3125": {
+      "issue": 25,
+      "score": 83.86,
+      "suggested_at": "2026-12-25T17:44:20+00:00"
     },
     "umogal": {
       "issue": 6,
