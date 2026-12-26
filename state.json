@@ -27,7 +27,6 @@
     "salikhussain593-code",
     "shahidazam2020-oss",
     "standardgalactic",
-    "sungeer",
     "temptypo",
     "umar71-PY"
   ],
@@ -565,11 +564,16 @@
       "count": 4,
       "event": "suggestions_published",
       "issue": 25
+    },
+    {
+      "at": "2026-12-26T09:55:16+00:00",
+      "event": "lost_follower",
+      "login": "sungeer"
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-21",
-  "last_run_at": "2026-12-26T02:58:41+00:00",
+  "last_run_at": "2026-12-26T09:55:16+00:00",
   "last_suggestion_date": "2026-12-25",
   "last_suggestion_issue": 25,
   "me": "SamucaFront",
