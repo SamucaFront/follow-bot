@@ -569,13 +569,19 @@
       "at": "2026-12-26T09:55:16+00:00",
       "event": "lost_follower",
       "login": "sungeer"
+    },
+    {
+      "at": "2026-12-26T16:22:43+00:00",
+      "count": 8,
+      "event": "suggestions_published",
+      "issue": 26
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-21",
-  "last_run_at": "2026-12-26T09:55:16+00:00",
-  "last_suggestion_date": "2026-12-25",
-  "last_suggestion_issue": 25,
+  "last_run_at": "2026-12-26T16:22:43+00:00",
+  "last_suggestion_date": "2026-12-26",
+  "last_suggestion_issue": 26,
   "me": "SamucaFront",
   "pending_review": {
     "approved_at": null,
@@ -727,6 +733,11 @@
       "score": 78.02,
       "suggested_at": "2026-11-27T12:15:01+00:00"
     },
+    "Frosmin": {
+      "issue": 26,
+      "score": 59.68,
+      "suggested_at": "2026-12-26T16:22:43+00:00"
+    },
     "GustavoGutierrez": {
       "issue": 7,
       "score": 43.54,
@@ -767,10 +778,20 @@
       "score": 64.14,
       "suggested_at": "2026-11-28T12:58:20+00:00"
     },
+    "Kourva": {
+      "issue": 26,
+      "score": 67.96,
+      "suggested_at": "2026-12-26T16:22:43+00:00"
+    },
     "Lawan1227": {
       "issue": 18,
       "score": 69.8,
       "suggested_at": "2026-12-19T14:08:25+00:00"
+    },
+    "MarekDomas": {
+      "issue": 26,
+      "score": 72.92,
+      "suggested_at": "2026-12-26T16:22:43+00:00"
     },
     "Mau-MR": {
       "issue": 23,
@@ -1157,6 +1178,11 @@
       "score": 85.61,
       "suggested_at": "2026-12-19T14:08:25+00:00"
     },
+    "dulumao": {
+      "issue": 26,
+      "score": 33.34,
+      "suggested_at": "2026-12-26T16:22:43+00:00"
+    },
     "edlgg": {
       "issue": 23,
       "score": 68.98,
@@ -1302,10 +1328,20 @@
       "score": 77.71,
       "suggested_at": "2026-12-25T17:44:20+00:00"
     },
+    "hj3938": {
+      "issue": 26,
+      "score": 70.09,
+      "suggested_at": "2026-12-26T16:22:43+00:00"
+    },
     "hotcoding85": {
       "issue": 1,
       "score": 47.41,
       "suggested_at": "2026-11-27T12:15:01+00:00"
+    },
+    "hubayirp": {
+      "issue": 26,
+      "score": 42.18,
+      "suggested_at": "2026-12-26T16:22:43+00:00"
     },
     "hweyoung": {
       "issue": 21,
@@ -1446,6 +1482,11 @@
       "issue": 2,
       "score": 38.38,
       "suggested_at": "2026-11-28T12:58:20+00:00"
+    },
+    "magnologan": {
+      "issue": 26,
+      "score": 73.73,
+      "suggested_at": "2026-12-26T16:22:43+00:00"
     },
     "mainbsl4": {
       "issue": 11,
@@ -1616,6 +1657,11 @@
       "issue": 17,
       "score": 31.58,
       "suggested_at": "2026-12-18T13:50:36+00:00"
+    },
+    "rayku-dev": {
+      "issue": 26,
+      "score": 37.37,
+      "suggested_at": "2026-12-26T16:22:43+00:00"
     },
     "reanimat0r": {
       "issue": 18,
