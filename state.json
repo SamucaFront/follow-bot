@@ -27,8 +27,7 @@
     "salikhussain593-code",
     "shahidazam2020-oss",
     "standardgalactic",
-    "temptypo",
-    "umar71-PY"
+    "temptypo"
   ],
   "following": {
     "Fabioaug": {
@@ -581,11 +580,16 @@
       "count": 7,
       "event": "suggestions_published",
       "issue": 27
+    },
+    {
+      "at": "2026-12-27T19:44:41+00:00",
+      "event": "lost_follower",
+      "login": "umar71-PY"
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-21",
-  "last_run_at": "2026-12-27T14:33:18+00:00",
+  "last_run_at": "2026-12-27T19:44:41+00:00",
   "last_suggestion_date": "2026-12-27",
   "last_suggestion_issue": 27,
   "me": "SamucaFront",
