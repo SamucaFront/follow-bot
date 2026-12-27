@@ -575,13 +575,19 @@
       "count": 8,
       "event": "suggestions_published",
       "issue": 26
+    },
+    {
+      "at": "2026-12-27T14:33:18+00:00",
+      "count": 7,
+      "event": "suggestions_published",
+      "issue": 27
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-21",
-  "last_run_at": "2026-12-27T07:12:07+00:00",
-  "last_suggestion_date": "2026-12-26",
-  "last_suggestion_issue": 26,
+  "last_run_at": "2026-12-27T14:33:18+00:00",
+  "last_suggestion_date": "2026-12-27",
+  "last_suggestion_issue": 27,
   "me": "SamucaFront",
   "pending_review": {
     "approved_at": null,
@@ -752,6 +758,11 @@
       "issue": 18,
       "score": 69.06,
       "suggested_at": "2026-12-19T14:08:25+00:00"
+    },
+    "Ini-Amin": {
+      "issue": 27,
+      "score": 78.47,
+      "suggested_at": "2026-12-27T14:33:18+00:00"
     },
     "JawherKl": {
       "issue": 1,
@@ -927,6 +938,11 @@
       "issue": 11,
       "score": 79.13,
       "suggested_at": "2026-12-08T20:24:11+00:00"
+    },
+    "SouravVerma-art": {
+      "issue": 27,
+      "score": 61.14,
+      "suggested_at": "2026-12-27T14:33:18+00:00"
     },
     "TheRakeshPurohit": {
       "issue": 10,
@@ -1308,6 +1324,11 @@
       "score": 69.57,
       "suggested_at": "2026-11-29T19:13:52+00:00"
     },
+    "helenptrcia": {
+      "issue": 27,
+      "score": 50.15,
+      "suggested_at": "2026-12-27T14:33:18+00:00"
+    },
     "hessamhz": {
       "issue": 23,
       "score": 49.34,
@@ -1348,6 +1369,11 @@
       "score": 70.88,
       "suggested_at": "2026-12-21T17:54:14+00:00"
     },
+    "iblamesurya": {
+      "issue": 27,
+      "score": 74.1,
+      "suggested_at": "2026-12-27T14:33:18+00:00"
+    },
     "jabastien": {
       "issue": 22,
       "score": 48.79,
@@ -1373,6 +1399,11 @@
       "score": 87.52,
       "suggested_at": "2026-11-28T12:58:20+00:00"
     },
+    "joemar25": {
+      "issue": 27,
+      "score": 89.55,
+      "suggested_at": "2026-12-27T14:33:18+00:00"
+    },
     "jontybrook": {
       "issue": 21,
       "score": 37.89,
@@ -1382,6 +1413,11 @@
       "issue": 17,
       "score": 86.67,
       "suggested_at": "2026-12-18T13:50:36+00:00"
+    },
+    "kalaabalb": {
+      "issue": 27,
+      "score": 65.0,
+      "suggested_at": "2026-12-27T14:33:18+00:00"
     },
     "kalmancito": {
       "issue": 11,
@@ -1712,6 +1748,11 @@
       "issue": 12,
       "score": 50.21,
       "suggested_at": "2026-12-09T20:54:17+00:00"
+    },
+    "shiuly-28": {
+      "issue": 27,
+      "score": 53.09,
+      "suggested_at": "2026-12-27T14:33:18+00:00"
     },
     "sigco3111": {
       "issue": 13,
