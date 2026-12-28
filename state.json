@@ -585,13 +585,19 @@
       "at": "2026-12-27T19:44:41+00:00",
       "event": "lost_follower",
       "login": "umar71-PY"
+    },
+    {
+      "at": "2026-12-28T17:46:38+00:00",
+      "count": 3,
+      "event": "suggestions_published",
+      "issue": 28
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-21",
-  "last_run_at": "2026-12-28T06:26:09+00:00",
-  "last_suggestion_date": "2026-12-27",
-  "last_suggestion_issue": 27,
+  "last_run_at": "2026-12-28T17:46:38+00:00",
+  "last_suggestion_date": "2026-12-28",
+  "last_suggestion_issue": 28,
   "me": "SamucaFront",
   "pending_review": {
     "approved_at": null,
@@ -702,6 +708,11 @@
       "issue": 11,
       "score": 81.77,
       "suggested_at": "2026-12-08T20:24:11+00:00"
+    },
+    "CyberSys": {
+      "issue": 28,
+      "score": 88.89,
+      "suggested_at": "2026-12-28T17:46:38+00:00"
     },
     "Dirklectisch": {
       "issue": 21,
@@ -1658,6 +1669,11 @@
       "score": 78.51,
       "suggested_at": "2026-12-18T13:50:36+00:00"
     },
+    "peterruler": {
+      "issue": 28,
+      "score": 64.8,
+      "suggested_at": "2026-12-28T17:46:38+00:00"
+    },
     "pgryff": {
       "issue": 21,
       "score": 52.65,
@@ -1792,6 +1808,11 @@
       "issue": 21,
       "score": 87.79,
       "suggested_at": "2026-12-21T17:54:14+00:00"
+    },
+    "sonnylazuardi": {
+      "issue": 28,
+      "score": 98.57,
+      "suggested_at": "2026-12-28T17:46:38+00:00"
     },
     "ssghost": {
       "issue": 19,
