@@ -591,13 +591,19 @@
       "count": 3,
       "event": "suggestions_published",
       "issue": 28
+    },
+    {
+      "at": "2026-12-29T17:58:52+00:00",
+      "count": 5,
+      "event": "suggestions_published",
+      "issue": 29
     }
   ],
   "initialized": true,
   "last_review_date": "2026-12-21",
-  "last_run_at": "2026-12-29T09:31:30+00:00",
-  "last_suggestion_date": "2026-12-28",
-  "last_suggestion_issue": 28,
+  "last_run_at": "2026-12-29T17:58:52+00:00",
+  "last_suggestion_date": "2026-12-29",
+  "last_suggestion_issue": 29,
   "me": "SamucaFront",
   "pending_review": {
     "approved_at": null,
@@ -1039,6 +1045,11 @@
       "score": 49.36,
       "suggested_at": "2026-11-28T12:58:20+00:00"
     },
+    "andrewtjin": {
+      "issue": 29,
+      "score": 81.77,
+      "suggested_at": "2026-12-29T17:58:52+00:00"
+    },
     "andrewwhitecdw": {
       "issue": 15,
       "score": 46.74,
@@ -1083,6 +1094,11 @@
       "issue": 8,
       "score": 77.1,
       "suggested_at": "2026-12-05T19:15:01+00:00"
+    },
+    "briansu2004": {
+      "issue": 29,
+      "score": 64.29,
+      "suggested_at": "2026-12-29T17:58:52+00:00"
     },
     "bytearchive": {
       "issue": 18,
@@ -1133,6 +1149,11 @@
       "issue": 5,
       "score": 49.77,
       "suggested_at": "2026-12-02T15:39:28+00:00"
+    },
+    "curtis18": {
+      "issue": 29,
+      "score": 55.73,
+      "suggested_at": "2026-12-29T17:58:52+00:00"
     },
     "cyp0633": {
       "issue": 25,
@@ -1704,6 +1725,11 @@
       "score": 49.8,
       "suggested_at": "2026-12-20T13:17:13+00:00"
     },
+    "rahulmr": {
+      "issue": 29,
+      "score": 86.79,
+      "suggested_at": "2026-12-29T17:58:52+00:00"
+    },
     "rahulsprajapati": {
       "issue": 11,
       "score": 84.13,
@@ -1933,6 +1959,11 @@
       "issue": 21,
       "score": 76.88,
       "suggested_at": "2026-12-21T17:54:14+00:00"
+    },
+    "yibit": {
+      "issue": 29,
+      "score": 58.44,
+      "suggested_at": "2026-12-29T17:58:52+00:00"
     },
     "zhzh2001": {
       "issue": 4,
